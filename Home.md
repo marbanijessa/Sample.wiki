@@ -1,8 +1,4 @@
-Bayad Center API
+NAME CODE CATEGORY
 
-Headers
 
-| Name | Type | Description|
-|-------|-------|-----------|
-|Content-Type|String| application/json |
-|X-API-KEY| String | Token |
+|ISLACOM|BC_SLCOM|UTILITIES|
